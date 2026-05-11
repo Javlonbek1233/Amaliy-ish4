@@ -1,0 +1,6 @@
+{
+  "name": "MovieMind",
+  "description": "TMDB API va AI tavsiyalar tizimi bilan ta'minlangan zamonaviy kino platformasi",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #E50914;
+  --color-dark: #0a0a0a;
+}
+
+@layer base {
+  body {
+    @apply bg-[#0a0a0a] text-[#e5e5e5] antialiased;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+@layer utilities {
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.bg-hero-gradient {
+  background: linear-gradient(to right, #000 0%, rgba(0,0,0,0.4) 60%, transparent 100%),
+              linear-gradient(to top, #0a0a0a 0%, transparent 100%);
+}
